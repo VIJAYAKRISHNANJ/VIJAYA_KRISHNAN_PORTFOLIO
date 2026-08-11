@@ -1,8 +1,3 @@
-Yes. Here is the **final README for your portfolio**, written in the same style as the `VijayX StartupWin` README you showed me.
-
-You can directly copy this into your `README.md`.
-
-````markdown
 # 🚀 Vijaya Krishnan J — Developer Portfolio
 
 A modern, responsive developer portfolio website showcasing my skills, education, experience, projects, resume, and software development journey.
